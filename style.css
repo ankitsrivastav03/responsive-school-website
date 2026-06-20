@@ -1,0 +1,387 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#07162d;
+color:white;
+}
+html{
+scroll-behavior:smooth;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#0c2244;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:25px;
+font-weight:700;
+color:gold;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+transition:0.4s;
+}
+
+.nav-links a:hover{
+color:gold;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url("https://images.unsplash.com/photo-1509062522246-3755977927d7");
+background-size:cover;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:gold;
+padding:15px 35px;
+text-decoration:none;
+color:#07162d;
+font-weight:bold;
+border-radius:50px;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px gold;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:80px;
+}
+
+.card{
+background:#0c2244;
+padding:40px;
+border-radius:20px;
+text-align:center;
+width:250px;
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-15px) rotateX(15deg);
+box-shadow:0 20px 40px rgba(255,215,0,.4);
+}
+
+.card h2{
+color:gold;
+font-size:40px;
+}
+
+footer{
+background:#0c2244;
+padding:20px;
+text-align:center;
+}
+.about-section{
+padding:100px 10%;
+text-align:center;
+}
+
+.about-section h1{
+font-size:50px;
+color:gold;
+margin-bottom:30px;
+}
+
+.about-section p{
+font-size:20px;
+line-height:35px;
+}
+
+.principal{
+padding:50px 10%;
+display:flex;
+justify-content:center;
+}
+
+.mission-container{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:80px;
+flex-wrap:wrap;
+}
+.admission-section{
+padding:100px 10%;
+text-align:center;
+}
+
+.admission-section h1{
+font-size:50px;
+color:gold;
+margin-bottom:20px;
+}
+
+.admission-section p{
+font-size:18px;
+margin-bottom:40px;
+}
+
+.admission-form{
+display:flex;
+justify-content:center;
+}
+
+.admission-form form{
+background:#0c2244;
+padding:40px;
+width:500px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(255,215,0,.3);
+}
+
+.admission-form input,
+.admission-form select,
+.admission-form textarea{
+width:100%;
+padding:15px;
+margin:15px 0;
+border:none;
+outline:none;
+border-radius:10px;
+font-size:16px;
+}
+
+.admission-form textarea{
+height:120px;
+resize:none;
+}
+
+.admission-form form:hover{
+transform:translateY(-10px);
+transition:.5s;
+}
+.academics{
+padding:100px 10%;
+text-align:center;
+}
+
+.academics h1{
+font-size:50px;
+color:gold;
+margin-bottom:50px;
+}
+
+.academic-cards{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+.gallery-section{
+padding:100px 10%;
+text-align:center;
+}
+
+.gallery-section h1{
+font-size:50px;
+color:gold;
+margin-bottom:50px;
+}
+
+.gallery-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.gallery-card{
+width:350px;
+height:250px;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(255,215,0,.3);
+transition:.5s;
+}
+
+.gallery-card:hover{
+transform:translateY(-15px) scale(1.05);
+}
+
+.gallery-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.5s;
+}
+
+.gallery-card img:hover{
+transform:scale(1.1);
+}
+.contact-section{
+padding:100px 10%;
+text-align:center;
+}
+
+.contact-section h1{
+font-size:50px;
+color:gold;
+margin-bottom:50px;
+}
+
+.contact-container{
+display:flex;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.contact-card,
+.contact-form{
+background:#0c2244;
+padding:40px;
+border-radius:20px;
+width:450px;
+box-shadow:0 10px 30px rgba(255,215,0,.3);
+transition:.5s;
+}
+
+.contact-card:hover,
+.contact-form:hover{
+transform:translateY(-10px);
+}
+
+.contact-card p{
+margin:20px 0;
+}
+
+.social-links a{
+color:gold;
+text-decoration:none;
+margin:10px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:15px;
+margin:15px 0;
+border:none;
+outline:none;
+border-radius:10px;
+}
+
+.contact-form textarea{
+height:150px;
+resize:none;
+}
+
+.map-section{
+padding:80px 10%;
+text-align:center;
+}
+
+.map-section h2{
+color:gold;
+margin-bottom:30px;
+}
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+}
+
+.nav-links{
+flex-direction:column;
+gap:15px;
+margin-top:20px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.stats,
+.mission-container,
+.academic-cards,
+.gallery-container,
+.contact-container{
+flex-direction:column;
+align-items:center;
+}
+
+.card,
+.gallery-card,
+.contact-card,
+.contact-form{
+width:90%;
+}
+
+.admission-form form{
+width:90%;
+}
+
+}
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:gold;
+color:#07162d;
+border:none;
+padding:15px 20px;
+font-size:20px;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(255,215,0,.5);
+}
+.hero h1{
+
+animation:slideDown 2s ease;
+
+}
+
+@keyframes slideDown{
+
+from{
+opacity:0;
+transform:translateY(-100px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
